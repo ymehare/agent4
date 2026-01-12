@@ -1,0 +1,7 @@
+name: Initialize Repo
+on: [push]
+jobs:
+  init:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo Initializing repository
